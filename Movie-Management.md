@@ -17,7 +17,7 @@ This schema illustrates how movie handling is done:
 
 ![](http://arthurclemens.github.io/asaplibrary/doc/img/movie_management_glance.png)
 
-The main movie controller (often called =AppController=) orders =MovieManager= to load a new movie. Once the movie has been loaded and its =LocalController= initialized, =MovieManager= sends out a =MovieManagerEvent= (=onMovieReady=) passing the local =LocalController= with the event.
+The main movie controller (often called `AppController`) orders =MovieManager= to load a new movie. Once the movie has been loaded and its `LocalController` initialized, `MovieManager` sends out a `MovieManagerEvent` (`onMovieReady`) passing the local `LocalController` with the event.
 
 In more detail:
 
