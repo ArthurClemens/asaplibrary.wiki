@@ -43,7 +43,7 @@ A [TraverseArrayEnumerator](http://arthurclemens.github.io/asaplibrary/html/org_
 
 > Enhanced array enumerator, with the option to loop and validate updates by way of a delegate. TraverseArrayEnumerator sends out traverse events of type TraverseArrayEnumeratorEvent.UPDATE. A TraverseArrayEnumerator can be used with a paging controller to navigate through a list of thumbs or search result pages.
 
-[Demo](http://arthurclemens.github.io/asaplibrary/examples/TraverseArrayEnumerator/web/TraverseArrayEnumerator.html)
+[Demo](http://arthurclemens.github.io/asaplibrary/examples/ThumbController/web/ThumbController.html)
 
 
 ## FlowManager
