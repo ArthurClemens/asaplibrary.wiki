@@ -4,7 +4,7 @@ One of the most used elements (by us) is the triad AppController - MovieManager 
 
 ## Translating, or multi-language sites
 
-Sites that are deployed in more than one language can benefit from the [Language Manager](./Language-Manager).
+Sites that are deployed in more than one language can benefit from the [Language Manager](http://arthurclemens.github.io/asaplibrary/html/org_asaplibrary_management_lang_LanguageManager.html) (API).
 
 ## Trees and Arrays
 
