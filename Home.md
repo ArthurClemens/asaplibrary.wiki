@@ -18,4 +18,4 @@ Similarly, array enumerators take away the manual work of working with arrays. T
 
 ## ActionQueue: scripted animation and function flows
 
-For scripting animations and basically all functions that need to be performed one by one: [ActionQueue](./ActionQueue).
+For scripting animations and basically all functions that need to be performed one by one: [ActionQueue](./ActionQueue:-scripted-animation-and-function-flows).
